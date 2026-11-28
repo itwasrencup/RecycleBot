@@ -1,9 +1,6 @@
 import discord
 from discord.ext import commands
 import random 
-import os
-import requests
-tips = ["you cant type 'quit' to quit", "eating uranium is an extremely good idea!", "C is superior to C++", "Imagine using windows, cant be me", "Git Gud", "The cake is a lie", 'print("im pretty sure im writing this wrong")', "Im genunely convinced that Artemis 13 is peak", "Domain Expansion: Infinite Random bs", 'helloworld("print") \n \n Syntax Error: Never code again']
 intents = discord.Intents.default()
 intents.message_content = True
 secret = "PUTTHEKEYHERE"
